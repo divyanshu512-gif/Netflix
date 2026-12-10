@@ -1,3 +1,3 @@
 # Netflix
 
-This analysis help to get information about top movies. It is going to tell about movies, which genre is top at most and public passionate to watch movies and analysis of movies on the basis viewers preference and movies they love to watch. So ready to see the best of all time and the greatest analysis of data in resent years of data ear. It has a best of the best so why wasting of
+This analysis help to get information about top movies. It is going to tell about movies, which genre is top at most and public passionate to watch movies and analysis of movies on the basis viewers preference and movies they love to watch. So ready to see the best of all time and the greatest analysis of data in resent years of data ear. It has a best of the best so why wasting of time
